@@ -1,0 +1,10 @@
+*.class
+*.docx
+*.doc
+~$*
+out/
+bin/
+.idea/
+*.iml
+.vscode/
+*.png
