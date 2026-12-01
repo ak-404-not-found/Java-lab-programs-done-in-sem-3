@@ -1,14 +1,5 @@
 # Object Oriented Programming Concepts Using Java: Lab Cycle 2026
 
-Lab programs for **S3 CSE**, Department of Computer Science & Engineering,
-Rajagiri School of Engineering and Technology (Autonomous).
-
-**Name:** YOUR NAME
-**Roll No:** YOUR ROLL NUMBER
-**Batch:** S3 CS (Alpha / Beta / Gamma / Delta)
-
----
-
 ## Repository Structure
 
 Each day of the lab has its own folder containing the Java programs for that day.
@@ -24,7 +15,9 @@ java-labs/
 ├── day8/
 ├── day9/
 ├── day10/
-└── README.md
+├──README.md
+└── .gitignore
+
 ```
 
 ---
@@ -102,14 +95,6 @@ java Main
 ## Tools Used
 
 - Java (JDK)
-- IDE / Editor: YOUR EDITOR (IntelliJ / Eclipse / VS Code / NetBeans)
 - Git and GitHub for version control
 
 ---
-
-## Course Details
-
-- **Course:** Object Oriented Programming Concepts Using Java
-- **Semester:** S3 CSE
-- **Lab Cycle:** 2026
-- **Institution:** Rajagiri School of Engineering and Technology (Autonomous)
